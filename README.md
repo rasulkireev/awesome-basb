@@ -166,3 +166,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 
 - [RoamResearch](https://roamresearch.com) - Paid outliner and networked note-taking tool often used for connected PKM systems.
 - [Screenpipe](https://screenpi.pe) ([GitHub](https://github.com/screenpipe/screenpipe)) - Open-source, capture-oriented screen and audio recorder with paid plans for feeding raw observations into a second-brain workflow.
+- [Off Grid AI Pro](https://getoffgridai.co/pro/) - Paid, closed-source add-on for Off Grid AI Desktop that captures your screen, meetings and clipboard into a searchable memory kept on your own device.
