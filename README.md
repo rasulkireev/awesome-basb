@@ -166,3 +166,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 
 - [RoamResearch](https://roamresearch.com) - Paid outliner and networked note-taking tool often used for connected PKM systems.
 - [Screenpipe](https://screenpi.pe) ([GitHub](https://github.com/screenpipe/screenpipe)) - Open-source, capture-oriented screen and audio recorder with paid plans for feeding raw observations into a second-brain workflow.
+- [ReadHandwriting](https://readhandwriting.com/) - Batch handwriting-to-text OCR workspace for moving multi-page handwritten journals, notebooks, and PDFs into editable Word (.docx) files with `[unclear]` proofreading markers (free Page 1 preview, pay-once pack).
