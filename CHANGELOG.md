@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-20
+
+- Added a bilingual Obsidian vault, a guide to personal data portability, and six tools for capturing and retrieving notes.
+- Corrected the Screenpipe license and link, and removed three inaccessible resources.
+
 ## 2026-06-20
 
 - Added a research paper on Obsidian second-brain usage, a minimalist AI-native Obsidian vault template, and local-first tools for note review and Logseq maintenance.
