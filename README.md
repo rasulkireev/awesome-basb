@@ -161,6 +161,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 - [SilverBullet](https://silverbullet.md) - Open-source, self-hosted Markdown knowledge base with wiki links, queries, tasks, and Lua automation.
 - [Lurnby](https://github.com/Roznoshchik/Lurnby) - Open-source active-reading app for highlighting, categorizing, reviewing, and remembering web articles and EPUBs.
 - [matryca-plumber](https://github.com/MarcoPorcellato/matryca-plumber) - Local-first Logseq daemon for semantic indexing, link hygiene, tag suggestions, and safe AI-assisted note maintenance.
+- [ReMynd](https://remyndai.com) - Desktop app for macOS and Windows that gives your computer local photographic memory for you and your AI agents, with local transcription, zero-retention cloud AI, and free MCP/CLI access.
 
 ### Paid
 
