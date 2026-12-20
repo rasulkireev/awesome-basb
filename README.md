@@ -170,7 +170,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 
 - [Carry](https://carry.md) - Browser extension that saves your ChatGPT, Claude, and Grok conversations as Markdown files in a local Obsidian vault.
 - [RoamResearch](https://roamresearch.com) - Paid outliner and networked note-taking tool often used for connected PKM systems.
-- [Screenpipe](https://screenpi.pe) ([GitHub](https://github.com/screenpipe/screenpipe)) - Open-source, capture-oriented screen and audio recorder with paid plans for feeding raw observations into a second-brain workflow.
 - [GetYouTubeTranscript](https://getyoutubetranscript.com/) - Capture tool that turns YouTube videos into timestamped transcripts and AI summaries you can export as Markdown into notes; free tier with paid plans.
 - [Off Grid AI Pro](https://getoffgridai.co/pro/) - Paid, closed-source add-on for Off Grid AI Desktop that captures your screen, meetings and clipboard into a searchable memory kept on your own device.
 - [ReadHandwriting](https://readhandwriting.com/) - Batch handwriting-to-text OCR workspace for moving multi-page handwritten journals, notebooks, and PDFs into editable Word (.docx) files with `[unclear]` proofreading markers (free Page 1 preview, pay-once pack).
+- [Screenpipe](https://screenpipe.com) ([GitHub](https://github.com/screenpipe/screenpipe)) - Source-available, capture-oriented screen and audio recorder with free and paid plans for feeding raw observations into a second-brain workflow.
