@@ -164,6 +164,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 - [Lurnby](https://github.com/Roznoshchik/Lurnby) - Open-source active-reading app for highlighting, categorizing, reviewing, and remembering web articles and EPUBs.
 - [Glasp](https://glasp.co/) - Web and PDF highlighter with YouTube transcripts and Kindle highlight import; exports to Markdown, Notion, Obsidian, and Roam. Free plan, with paid plans.
 - [matryca-plumber](https://github.com/MarcoPorcellato/matryca-plumber) - Local-first Logseq daemon for semantic indexing, link hygiene, tag suggestions, and safe AI-assisted note maintenance.
+- [ReMynd](https://remyndai.com) - Desktop app for macOS and Windows that gives your computer local photographic memory for you and your AI agents, with local transcription, zero-retention cloud AI, and free MCP/CLI access.
 
 ### Paid
 
