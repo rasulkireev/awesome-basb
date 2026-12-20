@@ -34,7 +34,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 - [Introducing The AI Second Brain](https://fortelabs.com/blog/introducing-the-ai-second-brain/) - Explores how AI can extend second-brain workflows for retrieval, synthesis, and creation.
 - [Building a Second Brain: The Illustrated Notes](https://maggieappleton.com/basb) - Visual notes that summarize core BASB ideas in an accessible, skimmable format.
 - [What Is a Second Brain? A Pragmatic Guide to Modern Personal Knowledge Management](https://www.apragmaticmind.com/blog/what-is-a-second-brain) - Grounded introduction to second-brain systems from a practical PKM perspective.
-- [Personal context should travel with the person](https://zortex.me/en/journal/news-personal-context-ownership) - Questions for evaluating whether a personal knowledge base can outlast an AI assistant, including where copies are stored and how to revoke access.
+- [Personal context should travel with the person](https://zortex.me/journal/news-personal-context-ownership) - Questions for evaluating whether a personal knowledge base can outlast an AI assistant, including where copies are stored and how to revoke access.
 - [Building Your AI Second Brain: A Practical Guide for the Overwhelmed Knowledge Worker](https://www.ronforbes.com/blog/building-your-ai-second-brain) - Walkthrough for using AI to capture, organize, and reuse knowledge work.
 - [A Second Brain with Capacities](https://capacities.io/blog/a-second-brain/) - Capacities-specific explanation of building an object-based second brain.
 - [My custom second brain setup, part 1: Why go custom?](https://luhr.co/blog/2023/04/19/my-custom-second-brain-setup-part-1-why-go-custom/) - Rationale for building a custom second-brain system instead of relying on one app.
@@ -64,7 +64,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 
 ## Courses
 
-- [Effortless Output in Roam](https://www.effortlessoutput.com/) - Course focused on turning Roam notes into consistent written output.
 - [Building a Second Brain](https://www.buildingasecondbrain.com/) - Official BASB course site and program overview.
 
 ## Videos
@@ -91,9 +90,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 - [How to Build a Second Brain in Notion](https://fortelabs.com/blog/how-to-build-a-second-brain-in-notion/) - Notion implementation guide for applying BASB inside a workspace.
 - [How to Build a Second Brain With Evernote](https://evernote.com/learn/how-to-build-a-second-brain) - Evernote guide for adapting BASB capture and organization workflows.
 - [A Guide to Building a Second Brain in Mem](https://newsletter.mem.ai/p/a-guide-to-building-a-second-brain) - Mem-specific walkthrough for creating a second-brain workflow.
-- [PARA Method in Anytype](https://doc.anytype.io/anytype-docs/use-cases/para-method-for-note-taking) - Anytype documentation for building PARA-style note organization.
 - [Use this Notion second brain template to get organized](https://zapier.com/blog/second-brain-notion-template/) - Zapier guide for using a Notion template to organize second-brain material.
-- [How to Build a Second Brain in Notion - The Eudaimon](https://theeudaimon.com/how-to-build-a-second-brain-in-notion/) - Independent Notion walkthrough for setting up a second-brain system.
 - [Public Second Brain with Quartz](https://www.ssp.sh/brain/public-second-brain-with-quartz/) - Guide to publishing a public second brain with Quartz.
 - [The Beginners Guide to Building a Second Brain](https://www.aidanhelfant.com/the-ultimate-guide-to-starting-your-very-own-second-brain/) - Beginner-friendly guide to starting a practical second-brain system.
 - [How to build your Second Brain using LogSeq](https://devlizioso.substack.com/p/how-to-build-your-second-brain-using) - Logseq-focused walkthrough for implementing second-brain workflows.
@@ -131,8 +128,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 - [Template for using Obsidian for P.A.R.A.](https://github.com/byarbrough/obsidian-para) - GitHub template for setting up PARA inside an Obsidian vault.
 - [Building a second brain - Workflowy template](https://workflowy.com/template/building-a-second-brain/) - Workflowy template for organizing BASB notes and projects.
 - [Obsidian AI Second Brain](https://github.com/jamesmcroft/obsidian-ai-second-brain) - Open-source Obsidian example that combines second-brain structure with AI workflows.
-- [PARA Starter Kit](https://forum.obsidian.md/t/para-starter-kit/223) - Obsidian forum starter kit for implementing PARA in a vault
-- [Second Brain Starter](https://github.com/secondbrainstarter/second-brain-starter) - Free bilingual (EN/DE) Obsidian starter vault: three folders, six templates, daily-note and 17-minute routine. No plugins or account needed.
+- [PARA Starter Kit](https://forum.obsidian.md/t/para-starter-kit/223) - Obsidian forum starter kit for implementing PARA in a vault.
+- [Second Brain Starter](https://github.com/secondbrainstarter/second-brain-starter) - Free English and German Obsidian vault with six templates and a 17-minute daily routine.
 - [Second Brain: Crafted, Curated, Connected, Compounded](https://brain.sspaeti.com/) - Public second brain example with visible structure and linked notes.
 - [obsidian-second-brain](https://github.com/eugeniughelbur/obsidian-second-brain) - GitHub template for an Obsidian-based second-brain vault.
 - [PARA Template for your Second Brain in Tana](https://www.cortexfutura.com/templates/para/) - Tana template for organizing a second brain around PARA.
@@ -164,13 +161,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 - [Lurnby](https://github.com/Roznoshchik/Lurnby) - Open-source active-reading app for highlighting, categorizing, reviewing, and remembering web articles and EPUBs.
 - [Glasp](https://glasp.co/) - Web and PDF highlighter with YouTube transcripts and Kindle highlight import; exports to Markdown, Notion, Obsidian, and Roam. Free plan, with paid plans.
 - [matryca-plumber](https://github.com/MarcoPorcellato/matryca-plumber) - Local-first Logseq daemon for semantic indexing, link hygiene, tag suggestions, and safe AI-assisted note maintenance.
-- [ReMynd](https://remyndai.com) - Desktop app for macOS and Windows that gives your computer local photographic memory for you and your AI agents, with local transcription, zero-retention cloud AI, and free MCP/CLI access.
+- [ReMynd](https://remyndai.com) - Free macOS and Windows app for searching screen history and transcripts locally or through MCP and the CLI.
 
 ### Paid
 
 - [Carry](https://carry.md) - Browser extension that saves your ChatGPT, Claude, and Grok conversations as Markdown files in a local Obsidian vault.
 - [RoamResearch](https://roamresearch.com) - Paid outliner and networked note-taking tool often used for connected PKM systems.
-- [GetYouTubeTranscript](https://getyoutubetranscript.com/) - Capture tool that turns YouTube videos into timestamped transcripts and AI summaries you can export as Markdown into notes; free tier with paid plans.
+- [GetYouTubeTranscript](https://getyoutubetranscript.com/) - Exports timestamped YouTube transcripts as Markdown for note-taking. Free and paid plans.
 - [Off Grid AI Pro](https://getoffgridai.co/pro/) - Paid, closed-source add-on for Off Grid AI Desktop that captures your screen, meetings and clipboard into a searchable memory kept on your own device.
-- [ReadHandwriting](https://readhandwriting.com/) - Batch handwriting-to-text OCR workspace for moving multi-page handwritten journals, notebooks, and PDFs into editable Word (.docx) files with `[unclear]` proofreading markers (free Page 1 preview, pay-once pack).
+- [ReadHandwriting](https://readhandwriting.com/) - Converts scanned journal pages and handwritten PDFs into editable Word documents for review. Free first-page preview, then paid packs.
 - [Screenpipe](https://screenpipe.com) ([GitHub](https://github.com/screenpipe/screenpipe)) - Source-available, capture-oriented screen and audio recorder with free and paid plans for feeding raw observations into a second-brain workflow.
