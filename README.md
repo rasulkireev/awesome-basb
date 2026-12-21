@@ -150,6 +150,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 - [Logseq Plugin: Quickly PARA Method](https://github.com/YU000jp/logseq-plugin-quickly-para-method) - Logseq plugin for quickly creating PARA-style pages and structure.
 - [para-shortcuts](https://github.com/gOATiful/para-shortcuts) - Shortcut collection for creating and navigating PARA folders.
 - [agent-second-brain](https://github.com/smixs/agent-second-brain) - Experimental open-source project for agent-assisted second-brain workflows.
+- [Mnemoverse](https://mnemoverse.com/) - Save a project decision in ChatGPT and recall it later in Claude Code. Free plan with paid upgrades.
 - [second-brain-cloudflare](https://github.com/rahilp/second-brain-cloudflare) - Cloudflare-based project for hosting and querying second-brain content.
 - [Readwise Official Obsidian Plugin](https://github.com/readwiseio/obsidian-readwise) - Official plugin for syncing Readwise highlights into Obsidian; requires a paid Readwise subscription.
 - [Obsidian Progressive Summarization](https://github.com/zhixindev/obsidian-progressive-summarization) - Obsidian plugin that supports progressive summarization workflows.
