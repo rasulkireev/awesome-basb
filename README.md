@@ -162,6 +162,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 - [Glasp](https://glasp.co/) - Web and PDF highlighter with YouTube transcripts and Kindle highlight import; exports to Markdown, Notion, Obsidian, and Roam. Free plan, with paid plans.
 - [matryca-plumber](https://github.com/MarcoPorcellato/matryca-plumber) - Local-first Logseq daemon for semantic indexing, link hygiene, tag suggestions, and safe AI-assisted note maintenance.
 - [ReMynd](https://remyndai.com) - Free macOS and Windows app for searching screen history and transcripts locally or through MCP and the CLI.
+- [Nuttle](https://nuttle.dev/en/) - Free, open-source (AGPL-3.0) macOS and Windows app that keeps the posts, comment threads, group chats, videos and email you read in one searchable local library, and shares it with Claude Code, Codex and other AI tools over MCP.
 
 ### Paid
 
