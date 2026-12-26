@@ -162,6 +162,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 - [Glasp](https://glasp.co/) - Web and PDF highlighter with YouTube transcripts and Kindle highlight import; exports to Markdown, Notion, Obsidian, and Roam. Free plan, with paid plans.
 - [matryca-plumber](https://github.com/MarcoPorcellato/matryca-plumber) - Local-first Logseq daemon for semantic indexing, link hygiene, tag suggestions, and safe AI-assisted note maintenance.
 - [ReMynd](https://remyndai.com) - Free macOS and Windows app for searching screen history and transcripts locally or through MCP and the CLI.
+- [Arbor](https://arborcurator.com/) - Names the photos and screenshots you save and files them into places you set up, like Books or Recipes, so you can search the words inside them later. For Mac, iPhone, iPad and Android, in early access. Free for up to 500 pictures, with a paid plan.
 
 ### Paid
 
