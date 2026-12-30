@@ -170,4 +170,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 - [GetYouTubeTranscript](https://getyoutubetranscript.com/) - Exports timestamped YouTube transcripts as Markdown for note-taking. Free and paid plans.
 - [Off Grid AI Pro](https://getoffgridai.co/pro/) - Paid, closed-source add-on for Off Grid AI Desktop that captures your screen, meetings and clipboard into a searchable memory kept on your own device.
 - [ReadHandwriting](https://readhandwriting.com/) - Converts scanned journal pages and handwritten PDFs into editable Word documents for review. Free first-page preview, then paid packs.
+- [Retenu](https://retenu.app/en/) - iPhone app that turns Instagram, TikTok, and Facebook videos you share to it into structured, searchable notes filed by theme, with read-only MCP access on the Pro plan. Five free credits, then paid plans.
 - [Screenpipe](https://screenpipe.com) ([GitHub](https://github.com/screenpipe/screenpipe)) - Source-available, capture-oriented screen and audio recorder with free and paid plans for feeding raw observations into a second-brain workflow.
